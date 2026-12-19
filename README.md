@@ -1,4 +1,4 @@
-# Windows Server 2025 and Windows 11 Enterprise PowerShell Administration Labs
+# Windows Server 2025 & PowerShell Administration Labs
 
 ---
 
