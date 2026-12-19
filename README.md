@@ -1,6 +1,4 @@
-# powershell-administration-toolkit
-
-Projects and labs for learning PowerShell administration.
+# Windows Server 2025 and Windows 11 Enterprise PowerShell Administration Labs
 
 ---
 
