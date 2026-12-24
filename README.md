@@ -9,12 +9,12 @@ All scripts and configurations are built and tested in an isolated virtualized e
 ## Lab Environment & Prerequisites
 
 ```mermaid
-graph LR
+flowchart LR
   subgraph VMnet10["VMnet10 host-only, 10.10.10.0/24"]
-    DC01["DC01: Server 2025<br>AD DS, DNS, DHCP, file shares<br>10.10.10.10"]
-    CLIENT01["CLIENT01: Windows 11<br>domain-joined"]
+    DC01["DC01: Windows Server 2025<br/>AD DS, DNS, DHCP, file shares<br/>10.10.10.10 (static)"]
+    CLIENT01["CLIENT01: Windows 11<br/>Domain-joined client<br/>IP from DHCP"]
   end
-  CLIENT01 --> DC01
+  CLIENT01 <-->|AD, DNS, DHCP, SMB| DC01
 ```
 
 ## Repository Structure
