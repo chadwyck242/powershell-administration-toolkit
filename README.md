@@ -2,17 +2,30 @@
 
 ## Overview
 
-A collection of hands-on labs to demonstrate practical Windows systems administration skills. The series of labs will cover PowerShell scripting and automation to take on tasks such as Active Directory management, Group Policy administration, system inventory and endpoint management. Further practical hand-on labs will continue into network configuration, system monitoring and troubleshooting.
+This repository is a collection of hands-on labs demonstrating practical Windows systems administration and automation skills. Using PowerShell, these labs automate core enterprise tasks including Active Directory management, Group Policy administration, system inventory, endpoint configuration, network setup, and troubleshooting.
 
-All labs and scripts are tested and  run in a virtualized environment using VMWare Workstation running instances of Windows Server 2025 and Windows 11 Enterprise, each designed to demonstrate evidenced real-world systems administration workflows and PowerShell automation. Technical documentation, testing results and practical demonstrations are included with each lab in this collection.
+All scripts and configurations are built and tested in an isolated virtualized environment on VMware Workstation running Windows Server 2025 and Windows 11 Enterprise. Each lab mirrors real-world systems administration workflows and includes technical documentation, testing logs, and verification screenshots.
 
-## Project Objectives
+## Lab Environment & Prerequisites
 
-## Lab Environment
+```mermaid
+graph LR
+  subgraph VMnet10["VMnet10 host-only, 10.10.10.0/24"]
+    DC01["DC01: Server 2025<br>AD DS, DNS, DHCP, file shares<br>10.10.10.10"]
+    CLIENT01["CLIENT01: Windows 11<br>domain-joined"]
+  end
+  CLIENT01 --> DC01
+```
 
-## Project Structure
+## Repository Structure
 
-## PowerShell Modules
+## Labs and Projects
+
+## Installation and Usage
+
+## Security Considerations
+
+## Future Development
 
 ---
 
