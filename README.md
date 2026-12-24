@@ -8,14 +8,39 @@ All scripts and configurations are built and tested in an isolated virtualized e
 
 ## Lab Environment & Prerequisites
 
+The PowerShell Administration Toolkit is developed and tested in a virtualized Windows environment using VMware Workstation. The lab provides an isolated environment for practicing Windows Server administration, Active Directory management, PowerShell scripting, and endpoint administration.
+
+### Infrastructure Components
+
+| Component | Description |
+| --- | --- |
+| Hypervisor | VMware Workstation |
+| Domain Controller | Windows Server 2025 |
+| Client Workstation | Windows 11 Enterprise |
+| Directory Services | Active Directory Domain Services (AD DS) |
+| Network Services | DNS and DHCP |
+| Networking | VMware Host-Only Virtual Network |
+| Scripting Environment | Windows PowerShell |
+| Development Environment | Visual Studio Code |
+| Version Control | Git and GitHub |
+
+### Network Topology
+
+The following diagram illustrates the primary lab environment and the relationship between the domain controller and domain-joined client workstation.
+
 ```mermaid
-flowchart LR
-  subgraph VMnet10["VMnet10 host-only, 10.10.10.0/24"]
-    DC01["DC01: Windows Server 2025<br/>AD DS, DNS, DHCP, file shares<br/>10.10.10.10 (static)"]
-    CLIENT01["CLIENT01: Windows 11<br/>Domain-joined client<br/>IP from DHCP"]
-  end
-  CLIENT01 <-->|AD, DNS, DHCP, SMB| DC01
+graph TD
+    subgraph VMware["VMware Workstation"]
+        subgraph Network["VMnet10 - Host-Only Network - 10.10.10.0/24"]
+            DC01["DC01<br/>Windows Server 2025<br/>AD DS / DNS / DHCP<br/>10.10.10.10"]
+            CLIENT01["CLIENT01<br/>Windows 11 Enterprise<br/>Domain Joined"]
+        end
+    end
+
+    CLIENT01 <-->|Domain Services / DNS| DC01
 ```
+
+Additional virtual machines and infrastructure components may be introduced as the project expands.
 
 ## Repository Structure
 
